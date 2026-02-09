@@ -27,7 +27,9 @@ function createWindow() {
   if (devUrl) {
     mainWindow.loadURL(devUrl);
   } else {
-    mainWindow.loadFile(path.join(process.cwd(), 'dist-renderer/index.html'));
+    const appPath = app.getAppPath();
+    const indexPath = path.join(appPath, 'dist-renderer', 'index.html');
+    mainWindow.loadFile(indexPath);
   }
 
   mainWindow.on('closed', () => {

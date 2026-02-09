@@ -22,6 +22,24 @@ npm run dev
 npm run build
 ```
 
+## Build macOS .app
+
+```bash
+npm install
+npm run dist:mac
+```
+
+Output goes to `release/` (DMG + ZIP). Use `npm run dist` for the current platform.
+
+## Build Windows installer
+
+```bash
+npm install
+npm run dist:win
+```
+
+Output goes to `release/` (NSIS installer + ZIP).
+
 ## Tests
 
 ```bash
