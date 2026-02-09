@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-app: #0a0f13;
+  --bg-surface: #0f171d;
+  --bg-card: #141f28;
+  --bg-raised: #1a2630;
+}
+
+body {
+  margin: 0;
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at 18% 12%, #17242d, #0a0f13 62%);
+  color: #dce5ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #273849;
+  border-radius: 999px;
+}
+
+@layer utilities {
+  .bg-app {
+    background-color: var(--bg-app);
+  }
+
+  .bg-surface {
+    background-color: var(--bg-surface);
+  }
+
+  .bg-card {
+    background-color: var(--bg-card);
+  }
+
+  .bg-raised {
+    background-color: var(--bg-raised);
+  }
+}
